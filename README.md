@@ -1,4 +1,4 @@
-## Hi there 👋
+##  Hola soy Rosmar 👋
 
 <!--
 **rosmar01/rosmar01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Soy estoudiante de desarrollo de aplicaciones multiplataformas
+Aprendiento HTML, a programar en Java y a realziar bases de datos.
